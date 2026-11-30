@@ -32,8 +32,6 @@ I enjoy exploring different architectural patterns, understanding how systems wo
 
 - System Design.
 
-- UI/UX Design.
-
 ## Technologies & Tools
 
 <div align="center">
