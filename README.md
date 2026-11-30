@@ -14,14 +14,14 @@ Em particular, tenho interesse em engenharia de software e arquitetura de softwa
 
 Gosto de explorar diferentes padrões arquitetônicos, entender como os sistemas funcionam nos bastidores e criar ferramentas que tornam o processo de desenvolvimento mais eficiente.
 
-## Areas of Interest
+## Áreas De interesse
 
 - FullStack Development.
 
 - Software Engineering.
 
 
-## Technologies & Tools
+## Tecnologias & Ferramentas
 
 <div align="center">
 
@@ -56,11 +56,11 @@ Gosto de explorar diferentes padrões arquitetônicos, entender como os sistemas
 
 </div>
 
-## GitHub Statistics
+## Estatísticas do GitHub 
 
 <div align="center">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=renan-prieto&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=renan-prieto&layout=compact&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="Most Used Languages"> </div>
 
-### Connect With Me
+### Conecte-se comigo
 
 ---
 
@@ -76,5 +76,5 @@ Gosto de explorar diferentes padrões arquitetônicos, entender como os sistemas
 </div>
 
 <div align="center">
-  <sub>Building, learning, and improving one project at a time.</sub>
+  <sub>Construindo e aprendendo</sub>
 </div>
