@@ -6,37 +6,53 @@
   </a>
 </div>
 
-## About Me
+## Sobre mim
 
-I'm Renan, a Software Development student currently completing my technical education.
+Sou um desenvolvedor de software, atualmente finalizando o ensino tecnico em Desenvolvimento de sistemas.
 
-I'm particularly interested in Software Engineering and Software Architecture, with a focus on designing well-structured, maintainable, and scalable applications.
+Em particular, tenho interesse em engenharia de software e arquitetura de software, com foco em projetar aplicações bem estruturadas, manteáveis e escaláveis. 
 
-I enjoy exploring different architectural patterns, understanding how systems work behind the scenes, and building tools that make the development process more efficient.
-
-- Studying Software Development.
-
-- Interested in Software Architecture and System Design.
-
-- Exploring software design patterns and architectural approaches.
-
-- Interested in UI/UX and creating intuitive interfaces.
-
-- Always looking to learn new technologies and improve my skills.
+Gosto de explorar diferentes padrões arquitetônicos, entender como os sistemas funcionam nos bastidores e criar ferramentas que tornam o processo de desenvolvimento mais eficiente.
 
 ## Areas of Interest
 
-- Software Architecture.
+- FullStack Development.
 
 - Software Engineering.
 
-- System Design.
 
 ## Technologies & Tools
 
 <div align="center">
 
-  <img alt="HTML5" title="HTML5" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">   <img alt="CSS3" title="CSS3" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">   <img alt="Python" title="Python" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">   <img alt="Git" title="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">   <img alt="GitHub" title="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">
+**Languages & Web**
+
+<div align="center">
+  <img alt="HTML5" title="HTML5" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
+  <img alt="CSS3" title="CSS3" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">
+  <img alt="Python" title="Python" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
+  <img alt="TypeScript" title="TypeScript" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">
+</div>
+
+**Frameworks & Platforms**
+
+<div align="center">
+  <img alt="Expo" title="Expo" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg">
+</div>
+
+**Database**
+
+<div align="center">
+  <img alt="MariaDB" title="MariaDB" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg">
+</div>
+
+**Tools & Environment**
+
+<div align="center">
+  <img alt="Git" title="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
+  <img alt="GitHub" title="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">
+  <img alt="Linux" title="Linux" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">
+</div>
 
 </div>
 
