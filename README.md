@@ -1,81 +1,66 @@
+# Renan Prieto
+
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%E2%8A%B9+" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=600&lines=Software+Engineering+Enthusiast;Aspiring+Software+Architect;Always+Learning+and+Building" alt="Typing SVG">
   </a>
 </div>
 
-#
+## About Me
 
-Me chamo Renan, atualmente estou concluindo o ensino médio e técnico em Desenvolvimento de sistemas. Tenho grande interesse em arquitetura/engenheria de software.
+I'm Renan, a Software Development student currently completing my technical education.
 
-#
+I'm particularly interested in Software Engineering and Software Architecture, with a focus on designing well-structured, maintainable, and scalable applications.
 
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
+I enjoy exploring different architectural patterns, understanding how systems work behind the scenes, and building tools that make the development process more efficient.
 
-<h3 align="left">Connect with me!</h3>
+- Studying Software Development.
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:renanprietodasilva501@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/renan-prieto-543a48398/)
+- Interested in Software Architecture and System Design.
 
+- Exploring software design patterns and architectural approaches.
 
-<h3 align="left">My Stack ~</h3>
+- Interested in UI/UX and creating intuitive interfaces.
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
+- Always looking to learn new technologies and improve my skills.
 
-<img
-    align="left"
-    alt="Github"
-    title="GitHub"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
-/>
+## Areas of Interest
 
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+- Software Architecture.
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+- Software Engineering.
 
-<br/>
-<br/>
+- System Design.
 
-<h3 align="left">GitHub Stats</h3>
+- UI/UX Design.
 
-<p>
+## Technologies & Tools
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=renan-prieto&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
-  />
+<div align="center">
 
-</p>
+  <img alt="HTML5" title="HTML5" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">   <img alt="CSS3" title="CSS3" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg">   <img alt="Python" title="Python" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">   <img alt="Git" title="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">   <img alt="GitHub" title="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg">
+
+</div>
+
+## GitHub Statistics
+
+<div align="center">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=renan-prieto&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=renan-prieto&layout=compact&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="Most Used Languages"> </div>
+
+### Connect With Me
+
+---
+
+<div align="center">
+
+  <a href="mailto:renanprietodasilva501@gmail.com">
+    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/renan-prieto-543a48398/">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+
+</div>
+
+<div align="center">
+  <sub>Building, learning, and improving one project at a time.</sub>
+</div>
