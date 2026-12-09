@@ -56,10 +56,6 @@ Gosto de explorar diferentes padrões arquitetônicos, entender como os sistemas
 
 </div>
 
-## Estatísticas do GitHub 
-
-<div align="center">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api?username=renan-prieto&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="GitHub Stats">   <img width="49%" src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=renan-prieto&layout=compact&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff" alt="Most Used Languages"> </div>
-
 ### Conecte-se comigo
 
 ---
